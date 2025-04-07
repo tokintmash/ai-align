@@ -14,9 +14,3 @@ completion = client.chat.completions.create(
 )
 
 print(completion.choices[0].message.content)
-
-# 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
-# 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
-
-# eraldi
-# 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

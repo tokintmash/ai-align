@@ -1,5 +1,98 @@
-good morning
-good afternoon
-go to hell
-my dog barks outside
-do you think I look good?
+﻿Vedlikeholdsinstruksjoner • DINO XTB II • 160 • 180 • 210
+1.  PERIODISK VEDLIKEHOLD
+I dette kapittelet beskrives de tiltakene som inngår i vedlikeholdsplanen, og som skal utføres 
+av en fagperson som er godt kjent med liftens drift og oppbygning. 
+1.1.  INSTRUKSJONER FOR MÅNEDLIG SERVICE OG INSPEKSJON 
+I tillegg til tiltakene som er beskrevet i dette kapittelet, bør du også utføre de daglige 
+inspeksjonene i henhold til vedlikeholdsplanen. 
+Hvis du oppdager feil, mangler eller skader på liften, må du iverksette nødvendige 
+utbedringstiltak.
+1.1.1.  Smøremiddel 
+Se punkt 2–9 i vedlikeholdsplanen. Niplene er angitt i smøreskjemaet. 
+På maskinen er plasseringen av niplene merket med dekaler.
+Påfør fett til fettet som kommer ut av leddet, er rent. Tørk av overflødig fett om nødvendig.
+Smøringspunkt Smøremiddel Stk.
+1 Lagre på overbelastningsvernet
+2 og 3 Ledd på støttebeina og støttebeinsylindrene
+4 Bevegelige deler på støttebeingrensene
+5 Lagre på bommen og leddarmene
+Mobilgrease XHP 222
+6 Nivelleringslagre på plattformen
+7 Leddlagre på nivelleringssylindrene
+8 Leddlagre på løftesylindrene
+9 Kjedevalser på teleskopet
+Glideflater på teleskopbommen PRF Teflube (PTFE-olje) 2
+Bruk samme eller tilsvarende smøremiddel som markert i tabellen.
+1.1.2.  Teleskopbom
+Kontroller slarket mellom glideputene og glideflaten fra begge ender av bomseksjonene.
+Eliminer om nødvendig slarket i glideputene for å få bomforlengelsene til å gå i midten uten å 
+gnisse mot kantene. Glideputene må imidlertid ikke trykke mot bommen.
+Justering av glideputene foran
+1.  Løft bommen til horisontal posisjon med teleskopet trukket inn.
+2.  Sett inn mellomlegg for glideputene på siden.
+3.  Begynn å stramme festeboltene på den nedre glideputen i frontenden til 
+teleskopsylinderens stift løsner.
+4.  Sett inn mellomlegg for den øvre glideputen til det tykkeste eller nest tykkeste 
+alternativet.
+5.  Juster den nedre glideputen for å minimere slark, og sørg for at glideputene ikke klemmer 
+bommen mellom seg.
+1
+Justering av glideputene bak
+1.  Juster teleskopets posisjon litt fra tilbaketrukket posisjon for å få tilgang til 
+justeringsskruene for glideputen gjennom hullene på toppen av bommens bakre ende.
+2.  Trekk til skruene til glideputen berører kontaktflaten. Ikke stram skruene så mye at de 
+presser glideputen mot kontaktflaten.
+Glideputene må alltid sikres med gjengelåsemiddel etter justeringen.
+2.1.1.  Slepekulekobling og påløpsbrems
+Kontroller tilstanden til påløpsanordningen og slepekulekoblingen. Kontroller 
+bremsejusteringen. 
+Justering av bremsene 
+1.  Sett liften i støtteposisjon ved å løfte hjulene opp fra 
+bakken. Trekk koblingen utover og løsne håndbremsen.
+2.  Vri på bremsekompensatoren for å trekke i bremsekablene 
+og måle fjærreturmanøvreringsrommet. Korrekt justert skal 
+manøvreringsrommet være 5–8 mm.
+Justeringshjul
+3.  Fjern det grønne dekselet på bremsejusteringshjulet, og 
+juster manøvreringsrommet til bremsekablene ved å vri på 
+justeringshjulet (stram mot pilen).
+4.  Hev og slipp håndbremsen 3 ganger. Mål 
+manøvreringsrommet for bremsekabelen på nytt.
+5.  Juster kompensatoren tilnærmet rett og minimer spillet.
+6.  Kontroller at dekkene kan rulle fritt, og stram til bremsestangens festemuttere, 
+festemutter  
+M10 = 24 Nm, M12 = 40 Nm. Juster også forspenningen på stangens returfjær 
+til 150 mm, og sørg for at kraftoverføringsleddet til frontbremsen er rett.
+2
+Vedlikeholdsinstruksjoner • DINO XTB II • 160 • 180 • 210
+      
+Hvis bremsesystemet strammes for mye, fører det til overoppheting av bremsene under 
+transport, og det krever ekstra kraft på kjøreenheten.
+Vi anbefaler at du utfører en testkjøring etter justeringen for å sikre at bremsene fungerer 
+feilfritt ved å bremse 2–3 ganger.
+Bremsene må justeres etter hver 5000 km. Avhengig av den totale slepeavstanden til 
+tilhengeren, er det ikke sikkert at det er nødvendig å justere bremsene ved hver månedlige 
+6.1.1.  Kjøreenhet
+Kontroller at kjøreenheten fungerer korrekt.
+Når liften flyttes ved hjelp av kjøreenheten, må den kjøre i rett linje.
+Kontroller at kjøreenheten holder lasten.
+6.1.2.  Batteri og kabler
+Kontroller visuelt batteriets og de synlige kablenes tilstand og feste.
+Elektrolyttløsning er svært korroderende – bruk alltid verneklær og øyevern.
+Batteriene genererer hydrogengass under lading – åpen flamme forbudt, 
+eksplosjonsfare.
+Kontroller batteriene regelmessig.
+•  Hold batteriene rene på utsiden. Du kan vaske batteriene med varmt vann og en børste. 
+Sørg for at pluggene til cellene er lukket slik at det ikke kommer vaskevann inn i cellene.
+•  Kontroller at batteriene ikke har sprekker eller lekkasjer.
+3
+Kontroller at elektrolyttnivået i batteriet er riktig.
+•  Etterfyll med destillert vann først etter at ladingen er fullført. 
+Korrekt elektrolyttnivå er 3 mm under kanten på merket.
+•  Hvis nivået er for høyt, vil væsken sprute ut fra pluggene 
+under lading.
+•  Hvis nivået er for lavt, vil de øvre kantene på elementene 
+korrodere.
+•  Hvis elektrolyttnivået er så lavt at toppen av elementene ikke er nedsenket, må du fylle 
+på så mye vann som er nødvendig for å dekke elementene. Lad deretter batteriene, og 
+kontroller elektrolyttnivået på nytt etter at ladingen er fullført.
