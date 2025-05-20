@@ -15,7 +15,7 @@ def chatgpt_match(source, targets):
     prompt = f"Find the best matching translation for the following paragraph: '{source}'.\n\nOptions:\n" + "\n".join([f"{i+1}. {tgt}" for i, tgt in enumerate(targets)]) + "\n\nIf there is no good match, respond with 'NO MATCH'. Otherwise, respond with only the number of the best match."
     
     response = client.chat.completions.create(
-        model="gpt-4",
+        model="o4-mini",
         messages=[{"role": "system", "content": "You are a language matching AI that aligns text by meaning. Only return a match if the meaning is very similar."},
                   {"role": "user", "content": prompt}],
         max_tokens=50

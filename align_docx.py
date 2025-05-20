@@ -28,10 +28,10 @@ def chatgpt_match(source, targets):
     prompt = f"Find the best matching translation for the following paragraph: '{source}'.\n\nOptions:\n" + "\n".join([f"{i+1}. {tgt}" for i, tgt in enumerate(targets)]) + "\n\nIf there is no good match, respond with 'NO MATCH'. Otherwise, respond with only the number of the best match."
     
     response = client.chat.completions.create(
-        model="gpt-4",
+        model="o4-mini",
         messages=[{"role": "system", "content": "You are a language matching AI that aligns text by meaning. Only return a match if the meaning is very similar."},
-                  {"role": "user", "content": prompt}],
-        max_tokens=50
+                  {"role": "user", "content": prompt}]
+        # max_tokens=50
     )
     
     result = response.choices[0].message.content.strip()
@@ -84,22 +84,22 @@ def align_paragraphs(source_paragraphs, target_paragraphs):
     
     return aligned_data, unmatched_source, unmatched_target
 
-def export_to_excel(aligned_data, unmatched_source, unmatched_target, output_file):
-    """Exports aligned paragraphs and unmatched paragraphs to an Excel file."""
-    # Create a DataFrame for aligned pairs
-    df_aligned = pd.DataFrame(aligned_data, columns=['Source Text', 'Target Text'])
+# def export_to_excel(aligned_data, unmatched_source, unmatched_target, output_file):
+#     """Exports aligned paragraphs and unmatched paragraphs to an Excel file."""
+#     # Create a DataFrame for aligned pairs
+#     df_aligned = pd.DataFrame(aligned_data, columns=['Source Text', 'Target Text'])
     
-    # Create DataFrames for unmatched paragraphs
-    df_unmatched_source = pd.DataFrame(unmatched_source, columns=['Unmatched Source'])
-    df_unmatched_target = pd.DataFrame(unmatched_target, columns=['Unmatched Target'])
+#     # Create DataFrames for unmatched paragraphs
+#     df_unmatched_source = pd.DataFrame(unmatched_source, columns=['Unmatched Source'])
+#     df_unmatched_target = pd.DataFrame(unmatched_target, columns=['Unmatched Target'])
     
-    # Export to Excel with multiple sheets
-    with pd.ExcelWriter(output_file, engine='openpyxl') as writer:
-        df_aligned.to_excel(writer, sheet_name='Aligned Pairs', index=False)
-        df_unmatched_source.to_excel(writer, sheet_name='Unmatched Source', index=False)
-        df_unmatched_target.to_excel(writer, sheet_name='Unmatched Target', index=False)
+#     # Export to Excel with multiple sheets
+#     with pd.ExcelWriter(output_file, engine='openpyxl') as writer:
+#         df_aligned.to_excel(writer, sheet_name='Aligned Pairs', index=False)
+#         df_unmatched_source.to_excel(writer, sheet_name='Unmatched Source', index=False)
+#         df_unmatched_target.to_excel(writer, sheet_name='Unmatched Target', index=False)
     
-    print(f"Excel file saved: {output_file}")
+#     print(f"Excel file saved: {output_file}")
 
 def export_to_word(aligned_data, unmatched_source, unmatched_target, output_file):
     """Exports aligned paragraphs and unmatched paragraphs to a Word document."""
@@ -135,12 +135,12 @@ def export_to_word(aligned_data, unmatched_source, unmatched_target, output_file
     print(f"Word file saved: {output_file}")
 
 # Example Usage
-source_file = "source.txt"  # Replace with actual source file path
-target_file = "target.txt"  # Replace with actual target file path
+source_file = "source.docx"  # Replace with actual source file path
+target_file = "target.docx"  # Replace with actual target file path
 
 source_paragraphs = read_file(source_file)
 target_paragraphs = read_file(target_file)
 
 aligned_data, unmatched_source, unmatched_target = align_paragraphs(source_paragraphs, target_paragraphs)
-export_to_excel(aligned_data, unmatched_source, unmatched_target, "aligned_output.xlsx")
+# export_to_excel(aligned_data, unmatched_source, unmatched_target, "aligned_output.xlsx")
 export_to_word(aligned_data, unmatched_source, unmatched_target, "aligned_output.docx")

@@ -4,7 +4,7 @@ client = OpenAI(api_key='sk-proj-Pv4s3s4JKgg-SKui2sH_Q8dTF9vPfccc7bAxqOYClvh1BEw
 
 
 completion = client.chat.completions.create(
-    model="gpt-4o",
+    model="o4-mini",
     messages=[
         {
             "role": "user",
