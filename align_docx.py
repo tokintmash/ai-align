@@ -7,7 +7,8 @@ from sklearn.metrics.pairwise import cosine_similarity
 # Initialize OpenAI client
 client = OpenAI(api_key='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')
 
-
+# Candiates amount
+top_n = 3
 
 def read_text_file(file_path):
     """Reads a text file and returns a list of paragraphs."""
@@ -34,9 +35,9 @@ def get_embedding(text, client, model="text-embedding-3-small"):
     )
     return response.data[0].embedding
 
-def get_top_n_similar_indices(source_embedding, target_embeddings, n=5):
+def get_top_n_similar_indices(source_embedding, target_embeddings, top_n):
     similarities = cosine_similarity([source_embedding], target_embeddings)[0]
-    return np.argsort(similarities)[-n:][::-1]  # Most similar first
+    return np.argsort(similarities)[-top_n:][::-1]  # Most similar first
 
 def chatgpt_match(source, candidate_targets):
     prompt = f"Find the best matching translation for the following paragraph: '{source}'.\n\nOptions:\n" + "\n".join([f"{i+1}. {tgt}" for i, tgt in enumerate(candidate_targets)]) + "\n\nIf there is no good match, respond with 'NO MATCH'. Otherwise, respond with only the number of the best match."
@@ -93,7 +94,7 @@ def chatgpt_match(source, candidate_targets):
 #     # If we couldn't parse the number or no good match was found
 #     return None
 
-def align_paragraphs(source_paragraphs, target_paragraphs, target_embeddings, top_n=5):
+def align_paragraphs(source_paragraphs, target_paragraphs, target_embeddings, top_n):
     aligned_data = []
     unmatched_source = []
     used_targets = set()
@@ -110,7 +111,7 @@ def align_paragraphs(source_paragraphs, target_paragraphs, target_embeddings, to
             continue
 
         # Get top-N similar candidates
-        top_indices = get_top_n_similar_indices(src_embedding, available_embeddings, n=top_n)
+        top_indices = get_top_n_similar_indices(src_embedding, available_embeddings, top_n)
         candidates = [available_targets[i] for i in top_indices]
 
         best_match = chatgpt_match(src, candidates)
@@ -226,7 +227,7 @@ aligned_data, unmatched_source, unmatched_target = align_paragraphs(
     source_paragraphs,
     target_paragraphs,
     target_embeddings,
-    top_n=5  # or 3–10 depending on size
+    top_n  # or 3–10 depending on size
 )
 
 
