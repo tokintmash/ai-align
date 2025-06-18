@@ -4,6 +4,7 @@ from openai import OpenAI
 import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
 from nltk.tokenize import sent_tokenize
+import re
 import nltk
 # nltk.download('punkt_tab')
 
@@ -18,16 +19,54 @@ top_n = 10 # Number of top candidates
 source_lang = 'english'
 target_lang = 'norwegian'
 
+def is_trivial_sentence(text):
+    """Returns True if the text is trivial and should be skipped."""
+    text = text.strip()
+
+    # Empty or whitespace
+    if not text:
+        return True
+
+    # Only digits (e.g. "1", "23")
+    if re.fullmatch(r'\d+', text):
+        return True
+
+    # Numbered headings (e.g. "1.", "1.1", "2.3.5")
+    if re.fullmatch(r'(\d+\.)+(\d+)?', text):
+        return True
+
+    # Only punctuation (common ones)
+    if re.fullmatch(r'[\.\,\-\–\—\:\;\!\?]+', text):
+        return True
+
+    return False
+
+# def read_text_file(file_path, language):
+#     """Reads a text file and returns a list of sentences, preserving sentence boundaries."""
+#     sentences = []
+#     with open(file_path, 'r', encoding='utf-8') as f:
+#         for line in f:
+#             text = line.strip()
+#             if text:
+#                 # Tokenize each paragraph/line separately
+#                 sentences.extend(sent_tokenize(text, language=language))
+#     return sentences
+
 def read_text_file(file_path, language):
-    """Reads a text file and returns a list of sentences, preserving sentence boundaries."""
+    """Reads a text file and returns a list of filtered sentences, preserving sentence boundaries."""
     sentences = []
     with open(file_path, 'r', encoding='utf-8') as f:
         for line in f:
             text = line.strip()
             if text:
-                # Tokenize each paragraph/line separately
-                sentences.extend(sent_tokenize(text, language=language))
+                # Tokenize and filter
+                filtered = [
+                    s for s in sent_tokenize(text, language=language)
+                    if not is_trivial_sentence(s)
+                ]
+                sentences.extend(filtered)
     return sentences
+
 
 def read_docx_file_sentence_level(file_path, language):
     doc = Document(file_path)

@@ -1,179 +1,73 @@
-﻿Innhold
-Vedlikeholdsanvisning • DINO XTB II •  160 • 180 • 210
-REGELMESSIG SERVICE
-I dette avsnittet angis instruksjoner for de tiltakene som inngår i vedlikeholdsprogrammet og som en kompetent serviceperson som kjenner til liftens funksjon og konstruksjon, har ansvar for.
-Anvisninger for månedlig service og kontroller
-I tillegg til tiltakene som er anført i dette punktet, skal du også utføre inspeksjonene iht. vedlikeholdsprogrammet som inngår i brukerens daglige rutiner.
-Om du observerer svikt, defekter eller skader, skal du gjennomføre nødvendige reparasjoner.
-Smøring av smørepunkter
-Avsnitt 2-9 i vedlikeholdsprogrammet.
-Smøreniplenes plasser er avmerket i skjemaet
-I maskinen er niplenes plasser avmerket med refleksdekaler.
-Tilsett smørefett til fettet som kommer ut av leddet, er rent.
-Tørk av overflødig fett ved behov.
-Smøremidler:
+﻿vedlikeholdsprogrammet som inngår i brukerens daglige rutiner.
 Esso Beacon EP2 eller tilsvarende.
-Teleskopets glideoverflater smøres med silikon.
-Smørepunkt
 Nummer i smøreskjemaet
-Overbelastningsbeskyttelsens lager
-1
 Ledd på støttebeina og støttebeinsylindrene
-2 og 3
-Støttebeinplatenes ledd, støttebeingrensebryternes bevegelige deler
-4
-Bommens og leddbommenes lager
-5
 Lager på arbeidskurvens nivellering
-6
-Hellingsylinderens leddlager
-7
-Løftesylindernes leddlager
-8
-Teleskopets glideoverflater og ruller
-9
-Kontroll og justering av klaringen mellom glideklossene og glideoverflatene
-Kontroller klaringen mellom glideklossene og glideoverflatene.
-Ved behov skal du eliminere glideklossenes klaring ved å justere slik at bomforlengelsene beveger seg på midten og ikke skrubber mot kantene.
-Glideklossene skal ikke presse bommen.
 Bruk alltid skrulåsvæske når du justerer glideklossenes skruer.
-Kontroller justeringen av tilhengerfestet og overkjøringsbremsen
-Kontroller tilhengerfestets og kulekoblingens tilstand.
-Kontroller bremsejusteringen.
-Justere bremsene 180XT - 210XT
-Bring liften til støtteposisjonen ved å løfte hjulene opp av bakken.
-Trekk koblingen utover, og slipp håndbremsen.
-Løsne stabilisatorens festemutre, og løsne bremsevaierne fra stabilisatoren.
-Trekk bremsevaierne, og mål manøvreringsrommet.
-Riktig justering for manøvreringsrommet bør være 5–8 mm.
-Fjern det grønne dekselet over bremsejusteringshjulet, og juster bremsevaiernes manøvreringsrom ved å vri justeringshjulet (stram mot pilen).
 Feste vaierne til stabilisatoren, og stram stabilisatorens festemutre til vaierne ikke har mer manøvreringsrom.
-løfte og slippe håndbremsen tre ganger.
 Løsne festemutrene, løsne vaierne fra stabilisatoren, og mål bremsevaierens manøvreringsrom igjen.
-Kontroller at dekkene kan rulle fritt, og stram bremsestangens fikseringsmutre, festemutter M10 = 24 Nm, M12 = 40 Nm.
-Juster også forspenningen av strammefjæren 150 mm, og sikre at forbremsens kraftoverføringsledd er rett.
-For kraftig stramming av bremsesystemet forårsaker overoppheting av bremsene under transport og krav til ekstra kraft på kjøreenheten.
-Vi anbefaler å utføre prøvekjøring etter justeringen for å sikre feilfri drift av bremsene ved å bremse 2–3 ganger.
-Justeringshjul
-Bremsene må justeres etter hver 5000. km. Avhengig av tilhengerens samlede slepeavstand er det ikke sikkert at justering er nødvendig ved hver månedlig service.
 C.3
 Kontroller drivsystemet
-Kontroller at drivsystemet fungerer riktig.
-Når liften kjøres med drivsystemet, skal den gå rett fram.
 Kontroller at drivsystemets lastreguleringsventiler er tette.
-Kontroller batteriets og elkablenes tilstand og feste
-Kontroller visuelt batteriets og de synlige elkablenes tilstand og feste.
 Kontroller funksjon og tilstand av arbeidskurvens nivelleringsanordning
 Kurven nivelleres med et såkalt slave-master-sylindersystem der mastersylinderen styrer slavesylinderen, som sitter under kurven.
 Arbeidskurvens horisontalposisjon garanteres av at systemets ventiler er tette.
-Nivelleringssystemet består av følgende deler:
 Mastersylinder
 Slavesylinder
-Lastreguleringsventil
 Doppeltlastreguleringsventil (8A og 8B)
 El-retningsventil
 Dersom arbeidskurvens fremre kant (sett fra brukeren) senkes, kan årsaken være:
-at lastreguleringsventilen ved slavesylinderens stempelstang lekker i retning mot el-ventilen, som ikke holder tett
-sylinderens interne lekkasje
-Dersom arbeidskurven svinger seg bakover (sett fra brukeren), kan årsaken være:
 at lastreguleringsventilen (4) ved kolven (bunnen) lekker i retning mot el-ventilen (5) som ikke er tett
-sylinderens interne lekkasje
 Ved lekkasje senkes arbeidskurven til lastreguleringsventil (3) under kurven stenger.
 Stengningen forårsakes av at trykket på stangens side faller til åpningsverdien, dvs.
-Dersom ventilene lekker, se serviceanvisningene for kontroll av lastereguleringsventilenes funksjon.
 Lastreguleringsventilenes innstillingsverdi:
 åpningstrykket av dobbelt-lastreguleringsventilene (4) er 21,5 MPa (215 bar)
 åpningstrykket av lastreguleringsventilen (3) under kurven er 21,5 MPa (215 bar)
 Endre ikke ventilenes justerte antall.
-anvisninger for tiltak som skal utføres 
-	med seks måneders mellomrom
-Dette vedlikeholdet skal utføres mellom de årlige vedlikeholdene, enten med 6 måneders eller 400 timers mellomrom avhengig av hva som er oppnådd tidligere.
-Ved siden av det ovennevnte vedlikeholdet, skal også de tiltakene som inngår i de periodiske daglige og månedlige vedlikeholdsrutine utføres
-Smøring av svinganordningens lager og tannkrans
-Kontroller visuelt svinganordningen og sveisefugene på den.
-Kontroller spesielt nøye festepunktene for leddene og svinglageret.
-Smør svinglageret og tannkransen.
-Smørepunktets nummer i smøreskjemaet:
-14.
+anvisninger for tiltak som skal utføres
+med seks måneders mellomrom
 Ta de halvmåneformede beskyttelsesplatene av liftens underside.
-Smør svinglagerets nipler (4 stk.).
+).
 Sett beskyttelsesplatene på plass.
-Smøring av teleskopsylinderens leddlager
 Tilsett smørefett til fettet som kommer ut av leddet, er rent.
 Tørk av overflødig fett ved behov.
-Smøremidler:
 Esso Beacon EP2 eller tilsvarende.
-Smørepunktets nummer i smøreskjemaet:
-11
-Smøring av Flyer-kjedene
 Smør de synlige delene av bommens Flyer-kjeder to ganger i året.
 Bruk kjedesmurningen Master 1-4014 eller tilsvarende.
 Kontroll av dekkfeste og -lufttrykk
 Kontroller hjulboltenes tiltrekkingsmoment og dekktrykket
-Hjulboltenes tiltrekkingsmoment 325 Nm
-Kontroller dekkenes ringtrykk.
-De rette trykkverdiene er merket på dekkene og nesehjulets feste.
-Dekkets høyeste bæreevne oppnås ved maksimalt påfyllingstrykk som står på dekket.
-Om dekket er skiftet ut, kontroller riktig trykket iht. markeringene på dekket.
+Om dekket er skiftet ut, kontroller riktig trykket iht.
+markeringene på dekket.
 Smøring av trekkanordningen og trekkhodet på påløpsbremsen
 Smørepunktets nummer i smøreskjemaet:
-13.
-Kulekoblingens bevegelige deler smøres lett ved behov.
-Kontroll av bremsens tilstand
-Følgende vedlikehold skal utføres enten hver sjette måned eller med et mellomrom på 13 000–15 000 km:
-kontroller slitasje av bromsbelegget
-kontroll av skyvebremsens funksjon (ved å prøvekjøre og testbremse noen ganger)
-smør skyvebremsens glideflater
-Hjullagrene er vedlikeholdsfrie og smurt for livstid.
-(Lagrene behøver ikke smøring og de verken behøver eller kan etterjusteres.)
-Lagrene bør roteres noen ganger med ca. 3 måneders mellomrom, for å sikre at den smørende oljefilmen ikke brytes.
-Smøring av drivsystemet
 Tilsett smørefett til fettet som kommer ut av leddet, er rent.
 Tørk av overflødig fett ved behov.
-Smøremidler:
 Esso Beacon EP2 eller tilsvarende.
 Smørepunktets nummer i smøreskjemaet:
-12
-Bruk av for høyt trykk ved smøring kan presse løs svinganordningens tetning.
 Compact-lagrene har en meget høy fasthet og er vedlikeholdsfrie.
-Under normale omstendigheter er lagerskader ytterst uvanlige.
-Om ekstreme forhold skulle føre til lagerskader må hele bremsetrommelen med innpressede lagre og låsemuttere byttes ut samtidig.
-Ovenstående service bør utføres av en spesialisert verksted.
 Kontroll av overbelastningsbeskyttelsens (RK 4) innstillinger
-Kontroller innstillinger for overbelastningsbeskyttelsen iht. følgende:
-Kontroller testlastene og innstillingsverdierne iht. tabellen i avsnittet ”Sikkerhetsanordninger”.
-Belast kurven med en testvekt.
-Kjør bommen vannrett.
-Etter dette kjør ut teleskopet til den røde signallampen tennes og bevegelsen stoppes.
-Mål slaglengden og sammenlign resultatet med verdien for RK4 iht. tabellen.
-I fall slaglengden er lengre, korriger innstillingene iht. anvisninger.
-Kontroller lastereguleringsventilenes funksjon.
-Kontroller ventilenes funksjon iht. anvisningene nedenfor.
-Om ventilen har lekket, skal tiltakene utføres iht. vedlikeholdsanvisningene etter kontrollanvisninger.
-1.
+følgende:
+tabellen i avsnittet ”Sikkerhetsanordninger”.
+tabellen.
+anvisninger.
+Kontroller ventilenes funksjon iht.
+anvisningene nedenfor.
+Om ventilen har lekket, skal tiltakene utføres iht.
+vedlikeholdsanvisningene etter kontrollanvisninger.
 Låseventiler for støttebeinsylindrene
-Løft liften fra bakken på støttebeina på jevnt underlag
 Mål chassisets høyde fra gulvet ved hvert støttebein
 la liften stå på plass i noen minutter.
-mål høydene på nytt.
-Måleverdiene skal være de samme som i begynnelsen.
-2.
 Lastreguleringsventiler for bomsylinderen og leddbomsylindrene
-kjør bommen i en posisjon der du sikkert kan måle dens aktuelle posisjon
 observer bommen i noen minutter
 utfør målingen på nytt Bommens posisjon burde være den samme som i begynnelsen.
-3.
 Teleskopsylinderens lastreguleringsventil
 ved å kjøre teleskopet i en viss posisjon
 mål lengden på teleskopsylinderens utslag
-kjør bommen nesten vertikalt og la den stå i denne posisjonen i noen minutter
 senk bommen og mål avstanden på nytt Iskun pituuden pitäisi olla sama.
-4.
 Lastreguleringsventilen på arbeidskurvens nivelleringssystem
-belast kurven med 100–200 kg
 mål høyden på kurvens bakre kant fra gulvet
 la liften stå på plass i noen minutter
-utfør målingen på nytt. høyden på kurvens bakre kant burde være den samme som i begynnelsen
+utfør målingen på nytt.
 Vedlikeholdsinstruksjoner for ventiler
 Demonter ventilen og gjør den ren
 Kontroller O-ringenes tilstand og bytt dem ut ved behov.
@@ -193,7 +87,6 @@ Service og vedlikehold skal kun utføres av faglært personell, som har god kjen
 Rengjør alltid liften grundig før service.
 De hydrauliske og elektriske komponentene må ikke åpnes hvis de er skitne.
 Forurensninger i systemet kan forårsake funksjonsforstyrrelser senere.
-Utvendig rengjøring utføres ved vask.
 elektriske og hydrauliske koblinger som skal åpnes bør først blåses tørre med f.eks. trykkluft
 beskytt de elektroniske komponentene med fuktavstøtende middel etter tørking
 stempelstangen må alltid beskyttes med f.eks.
@@ -206,7 +99,6 @@ Kontroller at det ikke finnes deformasjoner, bruddflater eller sprekker i støtt
 Kontroller også at støttebeinfoten svinger fritt i leddet.
 Kontroller støttebeinleddenes tilstand:
 senk støttebeina noe ned
-sving støttebeina sidelengs og kontroller om leddene oppviser spill
 inspiser mekanismen på støttebeinas grensebryter (funksjon og tilstand)
 bytt slitte deler ved behov
 smør leddene (se ”Smøreskjema”)
@@ -214,16 +106,11 @@ Senk støttebeina ned i støtteposisjon.
 Kontroll av rammekonstruksjonene, bomsystemet, arbeidskurven og kurvens bærer
 kontroller chassisets tilstand
 generell tilstand
-kontroller trekkbommens feste til rammen
-kontroller trekkanordningens tilstand og feste til chassiset
 kontroller felgene, hjulboltenes tiltrekkingsmoment, dekkene og dekktrykket
 kontroller at bommens transportstøtte er i godt stand
 Kontroller bommen:
-kjør teleskopet ut og kontroller at det ikke synes deformasjoner, overflateskader eller tegn på alvorlig slitasje
 kontroller også at sveisefugene ikke er slitte og at de ikke oppviser tegn på sprekker eller bruddflater
 kontroller at bommens festeører er i stand, og at de ikke har noen sprekker eller bruddflater
-kontroller hvis det har oppstått slark i bommens ledd og glideflater og juster ved behov.
-Smør glideflatene
 kontroller tilstanden til energioverføringskjedene og energioverføringskjedenes festeører samt skruenes tiltrekkingsmoment
 kontroller at arbeidskurvens festeører er i stand
 kontroller låsing av arbeidskurvens leddtapp
