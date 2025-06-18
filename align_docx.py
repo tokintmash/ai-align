@@ -112,7 +112,7 @@ def chatgpt_match(source, candidate_targets):
             {"role": "system", "content": "You align sentences that have the same meaning. Only return a match if meanings are equivalent. If unsure, return \"NO MATCH\"."},
             {"role": "user", "content": prompt}
         ]
-    )
+    ) 
     
     result = response.choices[0].message.content.strip()
     if "NO MATCH" in result.upper():
