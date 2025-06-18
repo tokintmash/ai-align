@@ -1,98 +1,206 @@
-﻿Maintenance instructions • DINO XTB II • 160 • 180 • 210
-1.  PERIODIC SERVICE
-The measures, included in the maintenance schedule, which are the responsibility of a 
-skilled service person, who is thoroughly familiar with the operation and structure of the lift, 
-are described in this chapter. 
-1.1.  INSTRUCTIONS FOR MONTHLY SERVICE AND INSPECTION 
-In addition to the measures given in this chapter, you should also carry out the daily 
-inspections according to the maintenance schedule. 
-If you observe any flaws, defects or damage in the lift, take the necessary corrective actions.
-1.1.1.  Lubrication 
-See points 2–9 in the maintenance schedule. The nipples are marked in the lubrication plan. 
-In the machine, their positions are marked with decals.
-Apply grease until the grease, that comes out of the joint, is clean. Wipe off excessive 
-grease, if necessary.
-Lubrication point Lubricant Pcs
-1 Bearings of the overload protection device
-Joints of the outriggers and the outrigger 
-2 and 3
-cylinders
-4 Moving parts of the outrigger limits
-5 Bearings of the boom and the articulated arms Mobilgrease XHP 222
-6 Levelling bearings of the platform
-7 Articulation bearings of the levelling cylinders
-8 Articulation bearings of the lifting cylinders
-9 Chain rollers of the telescope
-Sliding surfaces of the telescope PRF Teflube (PTFE oil) 2
-Use the same or equivalent lubricant as marked in the table.
-1.1.2.  Telescopic boom
-Check the play between the slide pads and the slide surface from both ends of the boom 
-sections.
-If necessary, eliminate the play of the slide pads to make the boom extensions run in the 
-centre without chafing the edges. The slide pads must, however, not press the boom.
-Adjusting the front end slide pads
-1.  Lift the boom to horizontal position with the telescope retracted.
-2.  Reshim slide pads on the side.
-3.  Start tightening the attachment bolts of the front end lower slide pad until the telescope 
-cylinder’s pin becomes loose.
-4.  Reshim the upper slide pad to that or the next thickest option.
-5.  Adjust the lower slide pad to minimize play, ensuring that the slide pads do not squeeze 
-the boom between them.
-1
-Adjusting the rear end slide pads
-1.  Adjust slightly the position of the telescope from retracted position to access the slide pad 
-adjustment screws through the holes on top of the rear end of the boom.
-2.  Tighten screws until the slide pad touches it’s mating surface. Do not tighten the screws 
-to the point where they compress the slide pad against its mating surface.
-The slide pads must always be secured after the adjustment using threadlocker.
-2.1.1.  Tow ball coupling and overrun brake
-Check the condition of the overrun device and the tow ball coupling. Check the brake 
-adjustment. 
-Adjusting the brakes 
-1.  Bring the lift to the support position by raising its wheels 
-off the ground. Pull the coupling outwards and release the 
-handbrake.
-2.  Twist the brake compensator to pull the brake wires and 
-measure their spring-return manoeuvring space. Correctly 
-adjusted the manoeuvring space should be 5-8 mm.
-3.  Remove the green cover of the brake adjustment wheel 
-Adjustment wheel
-and adjust the manoeuvring space of the brake wires 
-by turning the adjustment wheel (tightening towards the 
-arrow).
-4.  Raise and release the handbrake 3 times. Measure the 
-brake wire manoeuvring space again.
-5.  Adjust the compensator approximately straight and 
-minimize play.
-6.  Check that the tyres can roll free and tighten the brake rod fixing nuts, fixing nut  
-M10 = 24Nm, M12 = 40Nm. Also adjust the pre-tension of the rod’s return spring 
-150mm and ensure the front brake power transmission joint is straight.
-      
-2
+﻿Source segment
+"" on page 
+""
+"" on page 
+""
+ on page 
+"" on page 
+""
+page 
+..
+...
+Contents
+Contents
 Maintenance instructions • DINO XTB II • 160 • 180 • 210
-Tightening the brake system too much causes overheating of the brakes during 
-transportation, and added force requirement on the driving device.
-We recommend performing a test run after the adjustment in order to ensure flawless 
-operation of the brakes by braking 2-3 times.
-The brakes must be adjusted after every 5000 km. Depending on the total towing distance 
-of the trailer, the adjustment may not be necessary at every monthly service.
-6.1.1.  Driving device
+PERIODIC SERVICE
+The measures, included in the maintenance schedule, which are the responsibility of a skilled service person, who is thoroughly familiar with the operation and structure of the lift, are described in this chapter.
+INSTRUCTIONS FOR MONTHLY SERVICE AND INSPECTION
+In addition to the measures given in this chapter, you should also carry out the daily inspections according to the maintenance schedule.
+If you observe any flaws, defects or damage in the lift, take the necessary corrective actions.
+Lubrication
+See points 2–9 in the maintenance schedule.
+The nipples are marked in the lubrication plan.
+In the machine, their positions are marked with decals.
+Apply grease until the grease, that comes out of the joint, is clean.
+Wipe off excessive grease, if necessary.
+Use the same or equivalent lubricant as marked in the table.
+Lubrication point
+Lubricant
+Pcs
+1
+Bearings of the overload protection device
+Mobilgrease XHP 222
+2 and 3
+Joints of the outriggers and the outrigger cylinders
+4
+Moving parts of the outrigger limits
+5
+Bearings of the boom and the articulated arms
+6
+Levelling bearings of the platform
+7
+Articulation bearings of the levelling cylinders
+8
+Articulation bearings of the lifting cylinders
+9
+Chain rollers of the telescope
+Sliding surfaces of the telescope
+PRF Teflube (PTFE oil)
+2
+Telescopic boom
+Check the play between the slide pads and the slide surface from both ends of the boom sections.
+If necessary, eliminate the play of the slide pads to make the boom extensions run in the centre without chafing the edges.
+The slide pads must, however, not press the boom.
+Adjusting the front end slide pads
+Lift the boom to horizontal position with the telescope retracted.
+Reshim slide pads on the side.
+Start tightening the attachment bolts of the front end lower slide pad until the telescope cylinder’s pin becomes loose.
+Reshim the upper slide pad to that or the next thickest option.
+Adjust the lower slide pad to minimize play, ensuring that the slide pads do not squeeze the boom between them.
+Adjusting the rear end slide pads
+Adjust slightly the position of the telescope from retracted position to access the slide pad adjustment screws through the holes on top of the rear end of the boom.
+Tighten screws until the slide pad touches it’s mating surface.
+Do not tighten the screws to the point where they compress the slide pad against its mating surface.
+Tow ball coupling and overrun brake
+Check the condition of the overrun device and the tow ball coupling.
+Check the brake adjustment.
+Adjusting the brakes
+Bring the lift to the support position by raising its wheels off the ground.
+Pull the coupling outwards and release the handbrake.
+Twist the brake compensator to pull the brake wires and measure their spring-return manoeuvring space.
+Correctly adjusted the manoeuvring space should be 5-8 mm.
+Remove the green cover of the brake adjustment wheel and adjust the manoeuvring space of the brake wires by turning the adjustment wheel (tightening towards the arrow).
+Raise and release the handbrake 3 times.
+Measure the brake wire manoeuvring space again.
+Adjust the compensator approximately straight and minimize play.
+Check that the tyres can roll free and tighten the brake rod fixing nuts, fixing nut 
+M10 = 24Nm, M12 = 40Nm.
+Also adjust the pre-tension of the rod’s return spring
+150mm and ensure the front brake power transmission joint is straight.
+Tightening the brake system too much causes overheating of the brakes during transportation, and added force requirement on the driving device.
+We recommend performing a test run after the adjustment in order to ensure flawless operation of the brakes by braking 2-3 times.
+Driving device
 Check that the driving device is operating correctly.
 When the lift is transferred by means of the driving device, it must travel straight.
 Check the load holding of the driving device.
-6.1.2.  Battery and wiring.
+Battery and wiring.
 Check visually the condition and attachment of the battery and the visible wiring.
-Electrolytic liquid is highly corrosive – always wear protective clothing and eye guards.
-The batteries generate hydrogen gas during charging –  naked flame prohibited, 
-danger of explosion
 Check the batteries regularly
-•  Keep the batteries clean externally. You can wash the batteries with warm water and a 
-brush. Make sure the plugs for the cells are closed so that washing water cannot enter 
-the cells.
-•  Check that the batteries do not show cracks or leaks.
+Keep the batteries clean externally.
+You can wash the batteries with warm water and a brush.
+Make sure the plugs for the cells are closed so that washing water cannot enter the cells.
+Check that the batteries do not show cracks or leaks.
 Make sure the level of electrolyte in the battery is correct
-•  Top up with distilled water only after the charging is finished. 
-Correct level of the electrolyte is 3 mm below the edge of the 
-mark.
-•  If the level is too high, the liquid will spume out from the 
-plugs during charging.
+Top up with distilled water only after the charging is finished.
+Correct level of the electrolyte is 3 mm below the edge of the mark.
+If the level is too high, the liquid will spume out from the plugs during charging.
+If the level is too low, the upper edges of the elements will corrode.
+If the level of the electrolyte is so low, that the tops of the elements are not submerged, top up water as much as is required to cover the elements.
+After that, charge the batteries and recheck the electrolyte level after the charging is finished.
+Do not add battery acid to the battery, only distilled water.
+Control system and safety devices
+Test the operation of the emergency stop and the emergency descent system from both the ground control centre and the platform control centre.
+Test also the sound signal from the platform control centre.
+Lift the boom and extend the telescope about 1-2 metres.
+While driving the movement, push down the emergency stop button.
+The movement and motor should stop.
+From the ground control centre
+Using the emergency stop bypass, retract first the telescope slightly, then lower the boom slightly.
+Using the emergency descent hand pump, retract first completely the telescope, then lower the boom.
+From the platform control centre
+Pull up the emergency stop button.
+Using the emergency retraction, retract the telescope.
+Test the sound signal.
+Platform levelling system
+Put at least half of the nominal load on the platform.
+Drive the boom up and down a few times.
+The platform should stay levelled.
+If the platform, viewed by the operator, drifts forwards, the reason can be:
+A leak in the slave cylinder double load regulation valve (on the rod side) in the direction of the electric directional valve.
+An internal leakage in the cylinder.
+If the platform, viewed by the operator, drifts backwards, the reason can be:
+a leak in the load regulation valve on the piston side of the slave cylinder in the direction of the electric directional valve
+an internal leakage in the cylinder
+If the valves are not tight, refer to the service instructions for checking the load regulation valves.
+Do not change the preset values.
+Load holding and load regulation valves
+Check the operation of load holding and load regulation valves as follows.
+Level the machine with the outriggers so that the wheels are clearly off the ground
+Drive the articulated arms and boom up so that they are lifted from the support
+Extend the telescopic boom 30-50 cm
+Measure the height of the platform floor from the ground.
+Repeat the measurements after 60 minutes.
+The height should be no more than 100 mm different than at the beginning of the test.
+If the value has changed more, do a more detailed inspection as described in the annual inspections.
+The slide pads must always be secured after the adjustment using threadlocker.
+Adjustment wheel
+The brakes must be adjusted after every 5000 km. Depending on the total towing distance of the trailer, the adjustment may not be necessary at every monthly service.
+Electrolytic liquid is highly corrosive – always wear protective clothing and eye guards.
+The batteries generate hydrogen gas during charging –  naked flame prohibited, danger of explosion
+D.A.2
+instructions for inspections every 6 months
+These service measures must be carried out between the annual services at every 6 months or 400 hours, whichever comes first.
+In addition to these service measures, also carry out the measures included in the daily and monthly services.
+Turning device and gear ring
+Check visually the turning device and its welded seams.
+In particular, check the attachment points of the joints and the turning bearing.
+Lubrication point
+Lubricant
+Pcs
+14
+Turning gear bearings
+Mobilgrease XHP 222
+4
+14
+Outer parts of gear ring
+CEPLATTYN 300
+-
+Lubrication
+Lubrication point
+Lubricant
+Pcs
+11
+Articulation bearings of the telescope cylinder
+Mobilgrease XHP 222
+13
+Overrun
+12
+Joints of the driving device
+Brake wires
+Würth HHS Grease
+13
+Moving parts of the tow ball coupling
+9
+Visible parts of the Flyer-chains
+Axle and wheels
+Check the attachment.
+Tightening torque
+Wheel nuts
+325 Nm
+Check the tyre pressures:
+Use the max pressure marked on the tyre.
+The pressures for the jockey wheel are marked on its bracket.
+Check the condition of the brakes
+The following service measures must be carried out every six months or after driving 13,000–15,000 km:
+check the brake linings for wear
+check the operation of the overrun brake (by means of a test run – execute a few braking tests)
+The wheel bearings are lubricated for life and do not require any servicing.
+(The bearings do not require any lubrication and they cannot be adjusted.)
+Turn the wheels at least once every 3 months to keep the lubricating film intact.
+Sensors for overload protection device
+Check the adjustments of the overload protection device as follows:
+Check the test loads and the adjusted values in the table below.
+Put a test load onto the platform
+Drive the boom to a horizontal position.
+Drive the boom to a horizontal position from the ground control centre.
+First lower and then lift the rear edge of the work platform, using its levelling function.
+After this, extend the telescope until the red signal light starts flashing and the movement stops.
+Measure the stroke and compare it with the value for RK4 in the table.
+If the stroke is longer, readjust according to the instructions.
+Excess grease pressure may press out the turning bearing seal.
+Use only one pump with a
+grease gun (1.5g) per runing bearing nipple.
+The double row angular contact compact bearings have a long service-life and they are maintenance-free.
+Therefore, the bearings very rarely break under normal operating conditions.
+If a bearing fails due to exceptional operating conditions, replace the entire brake drum assembly with the pressed-in bearings and locking nut.
+Assign a specialised workshop for the work.

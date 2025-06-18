@@ -3,7 +3,9 @@ from docx import Document
 from openai import OpenAI
 
 # Initialize OpenAI client (replace 'your-api-key' with your actual key)
-client = OpenAI(api_key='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')
+f = open("key", "r")
+key = f.read()
+client = OpenAI(api_key=key)
 
 def read_text_file(file_path):
     """Reads a text file and returns a list of paragraphs."""
