@@ -108,7 +108,6 @@ def chatgpt_match(source, candidate_targets):
     response = client.chat.completions.create(
         model="gpt-4.1-mini",
         messages=[
-            # {"role": "system", "content": "You are a language matching AI that aligns text by meaning. Only return a match if the meaning is very similar."},
             {"role": "system", "content": "You align sentences that have the same meaning. Only return a match if meanings are equivalent. If unsure, return \"NO MATCH\"."},
             {"role": "user", "content": prompt}
         ]
