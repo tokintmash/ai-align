@@ -5,7 +5,9 @@ import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
 from nltk.tokenize import sent_tokenize
 import re
-import nltk
+
+# Download NLTK resources (only needed once)
+# import nltk
 # nltk.download('punkt_tab')
 
 
