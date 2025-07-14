@@ -6,3 +6,6 @@ source.docx
 target.docx
 source.txt
 target.txt
+dist/
+build/
+main.spec
