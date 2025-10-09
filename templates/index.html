@@ -5,12 +5,20 @@
   <body>
     <h1>{{ message }}</h1>
 
-    <h3>Select files</h3>
+    <h3>Enter data</h3>
     <form action="/upload" method="POST" enctype="multipart/form-data">
+      <p>API key</p>
+      <input type="text" name="api_key">
+      <p>ChatGPT model</p>
+      <input type="text" name="model">
       <p>Select source file</p>
       <input type="file" name="source_file">
       <p>Select target file</p>
       <input type="file" name="target_file">
+      <p>Source language english, french etc</p>
+      <input type="text" name="source_lang">
+      <p>Target language english, french etc</p>
+      <input type="text" name="target_lang">
       <button type="submit">Upload</button>
     </form>
     

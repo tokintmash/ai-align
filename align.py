@@ -194,8 +194,8 @@ def export_to_word(aligned_data, unmatched_source, unmatched_target, output_file
     print(f"Word file saved: {output_file}")
 
 # Example Usage
-source_file = "source.txt"  # Replace with actual source file path
-target_file = "target.txt"  # Replace with actual target file path
+source_file = "uploads/source_file.txt"  # Replace with actual source file path
+target_file = "uploads/target_file.txt"  # Replace with actual target file path
 
 source_paragraphs = read_file(source_file, source_lang)
 target_paragraphs = read_file(target_file, target_lang)
@@ -203,7 +203,6 @@ print("Computing embeddings for target paragraphs...")
 target_embeddings = [get_embedding(t, client) for t in target_paragraphs]
 
 
-# aligned_data, unmatched_source, unmatched_target = align_paragraphs(source_paragraphs, target_paragraphs)
 aligned_data, unmatched_source, unmatched_target = align_paragraphs(
     source_paragraphs,
     target_paragraphs,
@@ -211,6 +210,22 @@ aligned_data, unmatched_source, unmatched_target = align_paragraphs(
     top_n  # or 3–10 depending on size
 )
 
-
+def run_alignment(source_file, target_file, source_lang, target_lang, top_n):
+    client = OpenAI(api_key=key)
+    source_paragraphs = read_file(source_file, source_lang)
+    target_paragraphs = read_file(target_file, target_lang)
+    
+    target_embeddings = [get_embedding(t, client) for t in target_paragraphs]
+    
+    aligned_data, unmatched_source, unmatched_target = align_paragraphs(
+        source_paragraphs,
+        target_paragraphs,
+        target_embeddings,
+        top_n  # or 3–10 depending on size
+    )
+    
+    export_to_word(aligned_data, unmatched_source, unmatched_target, "aligned_output.docx")
+    return "aligned_output.docx"
+    
 # export_to_excel(aligned_data, unmatched_source, unmatched_target, "aligned_output.xlsx")
 export_to_word(aligned_data, unmatched_source, unmatched_target, "aligned_output.docx")

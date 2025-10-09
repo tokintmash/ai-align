@@ -7,4 +7,6 @@ target.docx
 source.txt
 target.txt
 /venv
+/__pycache__
+/uploads
 AGENT.md

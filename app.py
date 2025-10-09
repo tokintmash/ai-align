@@ -1,5 +1,6 @@
-from flask import Flask, render_template, request
+from flask import Flask, render_template, request, send_file
 import os
+from align import run_alignment
 
 app = Flask(__name__)
 
@@ -25,18 +26,30 @@ def upload_file():
     if target_file.filename == "":
         return "No target file", 400
     
-    source_filepath = os.path.join(UPLOAD_FOLDER, source_file.filename)
+    source_filepath = os.path.join(UPLOAD_FOLDER, "source_file.txt")
     source_file.save(source_filepath)
     
-    target_filepath = os.path.join(UPLOAD_FOLDER, target_file.filename)
+    target_filepath = os.path.join(UPLOAD_FOLDER, "target_file.txt")
     target_file.save(target_filepath)
     
-    return render_template(
-        "index.html",
-        message="Files uploaded successfully",
-        source_filename=source_file.filename,
-        target_filename=target_file.filename
-    )
+    # api_key = request.form.get("api_key")
+    # model = request.form.get("model")
+    source_lang = request.form.get("source_lang")
+    target_lang = request.form.get("target_lang")
+    top_n = 3
+     
+    output_path = run_alignment(source_filepath, target_filepath, source_lang, target_lang, top_n)
+    
+    return send_file(output_path, as_attachment=True)
+    
+    # return render_template(
+    #     "index.html",
+    #     message="Files uploaded successfully",
+    #     source_filename=source_file.filename,
+    #     target_filename=target_file.filename
+    # )
+    
+
 
 if __name__ == "__main__":
     app.run(host="localhost", port=8080, debug=True)
