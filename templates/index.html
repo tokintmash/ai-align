@@ -1,0 +1,28 @@
+<html>
+  <head>
+    <title>Alignment helper</title>
+  </head>
+  <body>
+    <h1>{{ message }}</h1>
+
+    <h3>Select files</h3>
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+      <p>Select source file</p>
+      <input type="file" name="source_file">
+      <p>Select target file</p>
+      <input type="file" name="target_file">
+      <button type="submit">Upload</button>
+    </form>
+    
+    {% if source_filename %}
+      <p>Uploaded file: {{ source_filename }}</p>
+    {% endif %}
+    
+    {% if target_filename %}
+      <p>Uploaded file: {{ target_filename }}</p>
+    {% endif %}
+    
+  
+
+  </body>
+</html>
