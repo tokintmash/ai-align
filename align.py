@@ -100,7 +100,7 @@ def get_top_n_similar_indices(source_embedding, target_embeddings, top_n):
     similarities = cosine_similarity([source_embedding], target_embeddings)[0]
     return np.argsort(similarities)[-top_n:][::-1]  # Most similar first
 
-def chatgpt_match(source, candidate_targets, client):
+def chatgpt_match(source, candidate_targets, client, gpt_model):
     prompt = f"Find the best matching translation for the following paragraph: '{source}'.\n\nOptions:\n" + "\n".join([f"{i+1}. {tgt}" for i, tgt in enumerate(candidate_targets)]) + "\n\nIf there is no good match, respond with 'NO MATCH'. Otherwise, respond with only the number of the best match."
     
     # Test prints
@@ -109,6 +109,7 @@ def chatgpt_match(source, candidate_targets, client):
     
     response = client.chat.completions.create(
         model="gpt-4.1-mini",
+        # model=gpt_model,
         messages=[
             {"role": "system", "content": "You align sentences that have the same meaning. Only return a match if meanings are equivalent. If unsure, return \"NO MATCH\"."},
             {"role": "user", "content": prompt}
@@ -126,7 +127,7 @@ def chatgpt_match(source, candidate_targets, client):
                 return candidate_targets[index]
     return None
 
-def align_paragraphs(source_paragraphs, target_paragraphs, target_embeddings, client, top_n):
+def align_paragraphs(source_paragraphs, target_paragraphs, target_embeddings, client, top_n, model):
     aligned_data = []
     unmatched_source = []
     used_targets = set()
@@ -146,7 +147,7 @@ def align_paragraphs(source_paragraphs, target_paragraphs, target_embeddings, cl
         top_indices = get_top_n_similar_indices(src_embedding, available_embeddings, top_n)
         candidates = [available_targets[i] for i in top_indices]
 
-        best_match = chatgpt_match(src, candidates, client)
+        best_match = chatgpt_match(src, candidates, client, model)
 
         if best_match is None:
             unmatched_source.append(src)
@@ -193,7 +194,7 @@ def export_to_word(aligned_data, unmatched_source, unmatched_target, output_file
     doc.save(output_file)
     print(f"Word file saved: {output_file}")
 
-def run_alignment(source_file, target_file, source_lang, target_lang, key, top_n):
+def run_alignment(source_file, target_file, source_lang, target_lang, key, top_n, model):
     client = OpenAI(api_key=key)
     source_paragraphs = read_file(source_file, source_lang)
     target_paragraphs = read_file(target_file, target_lang)
@@ -205,7 +206,8 @@ def run_alignment(source_file, target_file, source_lang, target_lang, key, top_n
         target_paragraphs,
         target_embeddings,
         client,
-        top_n  # or 3–10 depending on size
+        top_n,  # or 3–10 depending on size
+        model
         )
     
     export_to_word(aligned_data, unmatched_source, unmatched_target, "aligned_output.docx")

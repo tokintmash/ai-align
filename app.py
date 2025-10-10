@@ -9,8 +9,9 @@ os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 
 @app.route("/")
 def home():
-    message = "Hello message"
-    return render_template('index.html', message=message)
+    # message = "Hello message"
+    return render_template('index.html')
+    # return render_template('index.html', message=message)
 
 @app.route("/upload", methods=["POST"])
 def upload_file():
@@ -33,8 +34,9 @@ def upload_file():
     target_file.save(target_filepath)
     
     api_key = request.form.get("api_key")
-    # model = request.form.get("model")
-    top_n = int(request.form.get("top_n", "3"))
+    model = request.form.get("model")
+    print("model from app after form", model)
+    top_n = int(request.form.get("top_n"))
     source_lang = request.form.get("source_lang")
     target_lang = request.form.get("target_lang")
     # top_n = 3
@@ -42,17 +44,10 @@ def upload_file():
     output_path = run_alignment(
         source_filepath, target_filepath,
         source_lang, target_lang,
-        api_key, top_n
+        api_key, top_n, model
         )
     
     return send_file(output_path, as_attachment=True)
-    
-    # return render_template(
-    #     "index.html",
-    #     message="Files uploaded successfully",
-    #     source_filename=source_file.filename,
-    #     target_filename=target_file.filename
-    # ) 
 
 if __name__ == "__main__":
     app.run(host="localhost", port=8080, debug=True)

@@ -8,20 +8,21 @@
     <h3>Enter data</h3>
     <form action="/upload" method="POST" enctype="multipart/form-data">
       <p>API key</p>
-      <input type="text" name="api_key">
+      <input type="text" name="api_key" required>
       <p>ChatGPT model</p>
-      <input type="text" name="model">
+      <input type="text" name="model" required>
       <p>Number of embeddings candidates</p>
-      <input type="number" name="top_n">
+      <input type="number" name="top_n" required>
       <p>Select source file</p>
-      <input type="file" name="source_file">
+      <input type="file" name="source_file" required>
       <p>Select target file</p>
-      <input type="file" name="target_file">
+      <input type="file" name="target_file" required>
       <p>Source language english, french etc</p>
-      <input type="text" name="source_lang">
+      <input type="text" name="source_lang" required>
       <p>Target language english, french etc</p>
-      <input type="text" name="target_lang">
-      <button type="submit">Upload</button>
+      <input type="text" name="target_lang" required>
+      <p></p>
+      <button type="submit">Submit</button>
     </form>
     
     {% if source_filename %}
