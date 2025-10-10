@@ -12,9 +12,9 @@ import re
 
 
 # Initialize OpenAI client
-f = open("key", "r")
-key = f.read()
-client = OpenAI(api_key=key)
+# f = open("key", "r")
+# key = f.read()
+# client = OpenAI(api_key=key)
 
 # Globals
 top_n = 10 # Number of top candidates
@@ -100,7 +100,7 @@ def get_top_n_similar_indices(source_embedding, target_embeddings, top_n):
     similarities = cosine_similarity([source_embedding], target_embeddings)[0]
     return np.argsort(similarities)[-top_n:][::-1]  # Most similar first
 
-def chatgpt_match(source, candidate_targets):
+def chatgpt_match(source, candidate_targets, client):
     prompt = f"Find the best matching translation for the following paragraph: '{source}'.\n\nOptions:\n" + "\n".join([f"{i+1}. {tgt}" for i, tgt in enumerate(candidate_targets)]) + "\n\nIf there is no good match, respond with 'NO MATCH'. Otherwise, respond with only the number of the best match."
     
     # Test prints
@@ -126,7 +126,7 @@ def chatgpt_match(source, candidate_targets):
                 return candidate_targets[index]
     return None
 
-def align_paragraphs(source_paragraphs, target_paragraphs, target_embeddings, top_n):
+def align_paragraphs(source_paragraphs, target_paragraphs, target_embeddings, client, top_n):
     aligned_data = []
     unmatched_source = []
     used_targets = set()
@@ -146,7 +146,7 @@ def align_paragraphs(source_paragraphs, target_paragraphs, target_embeddings, to
         top_indices = get_top_n_similar_indices(src_embedding, available_embeddings, top_n)
         candidates = [available_targets[i] for i in top_indices]
 
-        best_match = chatgpt_match(src, candidates)
+        best_match = chatgpt_match(src, candidates, client)
 
         if best_match is None:
             unmatched_source.append(src)
@@ -193,24 +193,7 @@ def export_to_word(aligned_data, unmatched_source, unmatched_target, output_file
     doc.save(output_file)
     print(f"Word file saved: {output_file}")
 
-# Example Usage
-# source_file = "uploads/source_file.txt"  # Replace with actual source file path
-# target_file = "uploads/target_file.txt"  # Replace with actual target file path
-
-# source_paragraphs = read_file(source_file, source_lang)
-# target_paragraphs = read_file(target_file, target_lang)
-# print("Computing embeddings for target paragraphs...")
-# target_embeddings = [get_embedding(t, client) for t in target_paragraphs]
-
-
-# aligned_data, unmatched_source, unmatched_target = align_paragraphs(
-#     source_paragraphs,
-#     target_paragraphs,
-#     target_embeddings,
-#     top_n  # or 3–10 depending on size
-# )
-
-def run_alignment(source_file, target_file, source_lang, target_lang, top_n):
+def run_alignment(source_file, target_file, source_lang, target_lang, key, top_n):
     client = OpenAI(api_key=key)
     source_paragraphs = read_file(source_file, source_lang)
     target_paragraphs = read_file(target_file, target_lang)
@@ -221,11 +204,9 @@ def run_alignment(source_file, target_file, source_lang, target_lang, top_n):
         source_paragraphs,
         target_paragraphs,
         target_embeddings,
+        client,
         top_n  # or 3–10 depending on size
-    )
+        )
     
     export_to_word(aligned_data, unmatched_source, unmatched_target, "aligned_output.docx")
     return "aligned_output.docx"
-    
-# export_to_excel(aligned_data, unmatched_source, unmatched_target, "aligned_output.xlsx")
-# export_to_word(aligned_data, unmatched_source, unmatched_target, "aligned_output.docx")

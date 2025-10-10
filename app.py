@@ -1,6 +1,7 @@
 from flask import Flask, render_template, request, send_file
 import os
 from align import run_alignment
+from openai import OpenAI
 
 app = Flask(__name__)
 
@@ -32,13 +33,17 @@ def upload_file():
     target_filepath = os.path.join(UPLOAD_FOLDER, "target_file.txt")
     target_file.save(target_filepath)
     
-    # api_key = request.form.get("api_key")
+    api_key = request.form.get("api_key")
     # model = request.form.get("model")
     source_lang = request.form.get("source_lang")
     target_lang = request.form.get("target_lang")
     top_n = 3
      
-    output_path = run_alignment(source_filepath, target_filepath, source_lang, target_lang, top_n)
+    output_path = run_alignment(
+        source_filepath, target_filepath,
+        source_lang, target_lang,
+        api_key, top_n
+        )
     
     return send_file(output_path, as_attachment=True)
     
